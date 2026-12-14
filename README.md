@@ -78,6 +78,6 @@ Solidity · Foundry · Go · Python · TypeScript · Rust · Docker · Git · Ob
 ## Find me
 
 - GitHub: [@3956ray](https://github.com/3956ray)
-- Built by me: [ButtonPost](https://buttonpost.app)
+- Built by me: [ButtonPost](https://buttonpost.app), [KapokFrisbeeTeam](kapok.party)
 
 Open to remote / async-friendly engineering opportunities. Happy to talk about contract design, cross-chain architecture, security review, or building with AI agents.
